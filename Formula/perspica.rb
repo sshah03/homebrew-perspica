@@ -3,6 +3,14 @@ class Perspica < Formula
   homepage "https://github.com/sshah03/perspica"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/sshah03/homebrew-perspica/releases/download/perspica-0.6.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6f124ff6e1ed8eb9247b24b4a67a0caf7c76048056955e19d71e317e23a43f94"
+    sha256 cellar: :any_skip_relocation, sequoia:       "82887356e3f3dc30f4590bf175ecdc57d2fa20c3cc98a5f80d07017953e22a51"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "2d298386dd0d123035ce42fa16775d48bedef1755c6354edd99f7ee6eb647192"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "586cc96c73095fda7d00014075f1b357802bd5aa8134a1484adfbe13bd05c144"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/sshah03/perspica/releases/download/v0.6.1/perspica-aarch64-apple-darwin.tar.gz"
